@@ -6,7 +6,7 @@ I'm a Computer Engineering student passionate about backend and mobile developme
 
 ## 🚀 Projects
 
-🔭 I’m currently working on [NaviMate](https://github.com/oguzhanygi/showlogger) – a Flutter app that is used to track movies, TV series, and anime using TMDB API.  
+🔭 I’m currently working on [ShowLogger](https://github.com/oguzhanygi/showlogger) – a Flutter app that is used to track movies, TV series, and anime using TMDB API.  
 🌱 I’m currently learning ASP.NET Core and Flutter.  
 🎓 I am studying Computer Engineering at Çukurova University (4th year).  
 📫 Reach me at [oguzhanygo@gmail.com](mailto:oguzhanygo@gmail.com)
