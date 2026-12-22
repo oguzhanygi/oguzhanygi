@@ -1,18 +1,16 @@
 ## Hi, I'm Oğuzhan
 
-I'm a Junior Software Engineer working at a GIS software company. At work I focus on backend development, spatial data, and Windows Server deployments; outside of work I'm a Linux geek who enjoys CLI tooling.
+I'm a Junior Software Engineer at a GIS software company. I work full-stack from top to bottom, handling spatial databases, backend services, client-side interfaces, and Windows Server deployments. Outside of work, I build linux tools and mobile apps.
 
-- 💼 At work: **C#**, **ASP.NET Core**, **PostgreSQL / PostGIS**, **GDAL**, **JavaScript**, **IIS**
-- 🐧 On personal projects: **Linux**, **Bash / CLI**, and GNOME tooling
-- 📫 Reach me at [oguzhanygo@gmail.com](mailto:oguzhanygo@gmail.com)
+📫 Reach me at [oguzhanygo@gmail.com](mailto:oguzhanygo@gmail.com)
 
 ---
 
 ## Projects
 
-- **[Motherboard](https://github.com/oguzhanygi/motherboard-gnome-extension)** — Clipboard manager and emoji/emoticon/symbol/color picker extension for GNOME Shell.
-- **[ShowLogger](https://github.com/oguzhanygi/showlogger)** — Flutter app for tracking movies, TV series, and anime using the TMDB API.
-- **[NaviMate](https://github.com/oguzhanygi/navimate)** — Flutter accessibility app built to help people with disabilities navigate and get around more easily.
+- **[Motherboard](https://github.com/oguzhanygi/motherboard-gnome-extension)** — GNOME Shell extension combining a clipboard manager with an emoji, emoticon, symbol, and color picker.
+- **[ShowLogger](https://github.com/oguzhanygi/showlogger)** — Flutter app for tracking movies, TV shows, and anime using the TMDB API.
+- **[NaviMate](https://github.com/oguzhanygi/navimate)** — Flutter accessibility app built to help people with disabilities navigate more easily.
 
 ---
 
@@ -44,9 +42,3 @@ I'm a Junior Software Engineer working at a GIS software company. At work I focu
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 ![ROS](https://img.shields.io/badge/ROS-0A0FF9?style=for-the-badge&logo=ros&logoColor=white)
-
----
-
-## GitHub Stats
-
-![Oğuzhan's GitHub Stats](https://github-readme-stats.vercel.app/api?username=oguzhanygi&show_icons=true&theme=tokyonight)
